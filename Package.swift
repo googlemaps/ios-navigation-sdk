@@ -21,12 +21,12 @@ let package = Package(
   products: [
     .library(
       name: "GoogleNavigation", targets: ["GoogleNavigationTarget", "GoogleNavigationSwiftTarget"])
-  ], dependencies: [.package(url: "https://github.com/googlemaps/ios-maps-sdk", from: "11.4.0")],
+  ], dependencies: [.package(url: "https://github.com/googlemaps/ios-maps-sdk", exact: "11.5.0")],
   targets: [
     .binaryTarget(
       name: "GoogleNavigation",
-      url: "https://dl.google.com/geosdk/swiftpm/11.4.0/GoogleNavigation_3p.xcframework.zip",
-      checksum: "8047006c0a8e71ece00901a50f64493c36852e4a68eced45e2e09710cee66ea8"
+      url: "https://dl.google.com/geosdk/swiftpm/11.5.0/GoogleNavigation_3p.xcframework.zip",
+      checksum: "a5962d7c245e07e56456aa775ab0da194fd6ceaca9c9e2862faa06696849bb1e"
     ),
     .target(
       name: "GoogleNavigationTarget",
